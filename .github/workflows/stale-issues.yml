@@ -6,6 +6,6 @@ on: # yamllint disable-line rule:truthy
 
 jobs:
     stale-issues:
-        uses: "anolilab/workflows/.github/workflows/stale-issues.yml@ad133c06463ecade56b67dd20a793ed89cb1ae33" # v26.0.10 # main
+        uses: "anolilab/workflows/.github/workflows/stale-issues.yml@9f579d128159ee6021c9d3a0d2fbdecb224dfdce" # v26.0.11 # main
         with:
             target-repo: "anolilab/resume"

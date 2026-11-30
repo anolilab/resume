@@ -24,6 +24,6 @@ jobs:
             contents: "read"
             issues: "write" # to create the labels
             pull-requests: "write" # to read the files and apply the label
-        uses: "anolilab/workflows/.github/workflows/pr-size.yml@ad133c06463ecade56b67dd20a793ed89cb1ae33" # v26.0.10
+        uses: "anolilab/workflows/.github/workflows/pr-size.yml@9f579d128159ee6021c9d3a0d2fbdecb224dfdce" # v26.0.11
         with:
             target-repo: "anolilab/resume"
