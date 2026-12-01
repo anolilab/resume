@@ -205,10 +205,10 @@ catalogs:
       specifier: ^13.0.6
       version: 13.0.6
     '@commitlint/cli':
-      specifier: ^21.2.4
+      specifier: ^21.3.0
       version: 21.3.0
     '@commitlint/config-conventional':
-      specifier: ^21.2.4
+      specifier: ^21.3.0
       version: 21.3.0
     '@eslint/css':
       specifier: ^1.4.0
