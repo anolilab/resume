@@ -322,7 +322,7 @@ catalogs:
       specifier: ^4.1.1
       version: 4.1.1
     vitest:
-      specifier: ^5.1.1
+      specifier: ^5.1.2
       version: 5.1.2
 
 overrides:
