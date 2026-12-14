@@ -289,7 +289,7 @@ catalogs:
       specifier: ^8.5.34
       version: 8.5.35
     prettier:
-      specifier: ^3.10.1
+      specifier: ^3.10.2
       version: 3.10.2
     puppeteer:
       specifier: ^25.19.0

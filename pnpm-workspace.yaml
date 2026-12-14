@@ -42,7 +42,7 @@ catalog:
     lint-staged: ^17.6.3
     lodash.capitalize: ^4.2.1
     postcss: ^8.5.34
-    prettier: ^3.10.1
+    prettier: ^3.10.2
     puppeteer: ^25.19.0
     semantic-release: ^25.0.9
     sort-package-json: ^4.1.0
