@@ -11,7 +11,7 @@ jobs:
             contents: "read"
         uses: "anolilab/workflows/.github/workflows/test.yml@24c7a0fcf8d2b5c679592b083229f6abf2fda0e0" # v26.1.0
         with:
-            node_versions: "[\"22\", \"24\"]"
+            node_versions: "[\"22.24.0\", \"24.24.0\"]"
             os_matrix: "[\"ubuntu-latest\"]"
             extra_includes: "[]"
             test_command: "pnpm run test:coverage"

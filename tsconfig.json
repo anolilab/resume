@@ -6,7 +6,11 @@
         "target": "ESNext",
         "module": "ESNext",
 
-        "moduleResolution": "node",
+        "moduleResolution": "bundler",
+        // The package ships `types.d.ts`, but its `exports` map hides it.
+        "paths": {
+            "@anolilab/resume-schema": ["./node_modules/@anolilab/resume-schema/types.d.ts"]
+        },
         "resolveJsonModule": true,
         "allowJs": true,
         "strict": true,
