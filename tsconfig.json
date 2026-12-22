@@ -7,7 +7,6 @@
         "module": "ESNext",
 
         "moduleResolution": "bundler",
-        // The package ships `types.d.ts`, but its `exports` map hides it.
         "paths": {
             "@anolilab/resume-schema": ["./node_modules/@anolilab/resume-schema/types.d.ts"]
         },
@@ -33,6 +32,6 @@
         "isolatedModules": true,
         "skipLibCheck": true
     },
-    "include": ["src/**/*.ts", "src/main.tsx", "vitest.config.ts", "types.d.ts", "vite.config.ts", "bin/**/*.ts", "__tests__/**/*.ts"],
+    "include": ["src/**/*.ts", "src/main.tsx", "vitest.config.ts", "types.d.ts", "vite.config.ts", "bin/**/*.mts", "tests/**/*.ts"],
     "exclude": ["dist", "node_modules"]
 }

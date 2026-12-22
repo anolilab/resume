@@ -19,7 +19,9 @@ export default function getUrlFromUsername(site: string, username: string): stri
 
     const lowerSiteName = site.toLowerCase();
 
-    if (!username || !urlMap[lowerSiteName]) {
+    const host = urlMap[lowerSiteName];
+
+    if (!username || !host) {
         return undefined;
     }
 
@@ -28,8 +30,8 @@ export default function getUrlFromUsername(site: string, username: string): stri
     }
 
     if (lowerSiteName === "reddit" || lowerSiteName === "spotify") {
-        return `//open.${urlMap[site] as string}/user/${username}`;
+        return `//open.${host}/user/${username}`;
     }
 
-    return `//${urlMap[site] as string}/${username}`;
+    return `//${host}/${username}`;
 }

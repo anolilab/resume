@@ -1,16 +1,15 @@
 import type { ResumeSchema } from "@anolilab/resume-schema";
 import { format, formatDuration, intervalToDuration } from "date-fns";
-// eslint-disable-next-line no-restricted-imports
-import capitalize from "lodash.capitalize";
 
 import { getGithubRepoStars, getNetwork, getUrlFromUsername, SocialSites } from "./utils";
 import getGravatarUrl from "./utils/get-gravatar-url";
 
 const dateFormat = "MMM yyyy";
 
+const capitalize = (value: string): string => value.charAt(0).toUpperCase() + value.slice(1).toLowerCase();
+
 const formatter = async (resume: ResumeSchema): Promise<ResumeSchema> => {
-    // @ts-expect-error TODO fix types in ResumeSchema
-    const { email, picture, profiles } = resume.basics;
+    const { email, picture, profiles = [] } = resume.basics ?? {};
 
     if (!picture && typeof email === "string") {
         // @ts-expect-error TODO fix types in ResumeSchema
@@ -82,7 +81,7 @@ const formatter = async (resume: ResumeSchema): Promise<ResumeSchema> => {
         ["startDate", "endDate"].forEach((date) => {
             if (typeof educationInfo[date] === "string") {
                 // eslint-disable-next-line no-param-reassign
-                educationInfo[date] = format(new Date(educationInfo[date] as string), dateFormat);
+                educationInfo[date] = format(new Date(educationInfo[date]), dateFormat);
             }
         });
 
@@ -111,7 +110,7 @@ const formatter = async (resume: ResumeSchema): Promise<ResumeSchema> => {
         ["startDate", "endDate"].forEach((date) => {
             if (typeof volunteerInfo[date] === "string") {
                 // eslint-disable-next-line no-param-reassign
-                volunteerInfo[date] = format(new Date(volunteerInfo[date] as string), dateFormat);
+                volunteerInfo[date] = format(new Date(volunteerInfo[date]), dateFormat);
             }
         });
 
@@ -134,10 +133,12 @@ const formatter = async (resume: ResumeSchema): Promise<ResumeSchema> => {
         }
     });
 
-    for (const project of resume.projects ?? []) {
-        if (project.githubUrl) {
+    const projects = resume.projects ?? [];
+
+    for (const project of projects) {
+        if (typeof project.githubUrl === "string" && project.githubUrl !== "") {
             // eslint-disable-next-line no-await-in-loop
-            project.stars = await getGithubRepoStars(project.githubUrl as string);
+            project.stars = await getGithubRepoStars(project.githubUrl);
         }
     }
 

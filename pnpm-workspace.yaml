@@ -1,124 +1,122 @@
-allowBuilds:
-    esbuild: true
-    puppeteer: true
-    sharp: true
-    unrs-resolver: true
+"allowBuilds":
+    "esbuild": true
+    "puppeteer": true
+    "sharp": true
+    "unrs-resolver": true
 
-blockExoticSubdeps: true
+"blockExoticSubdeps": true
 
-catalog:
-    "@anolilab/commitlint-config": ^11.0.0
-    "@anolilab/eslint-config": ^31.0.3
-    "@anolilab/lint-staged-config": ^14.0.0
-    "@anolilab/prettier-config": ^11.0.0
-    "@anolilab/resume-schema": 2.0.3
-    "@anolilab/semantic-release-preset": ^13.4.43
-    "@anolilab/textlint-config": ^14.0.0
-    "@anolilab/unplugin-favicons": ^6.0.0
-    "@commitlint/cli": ^21.3.0
-    "@commitlint/config-conventional": ^21.3.0
-    "@eslint/css": ^2.0.1
-    "@fontsource/noto-sans-sc": ^5.3.2
-    "@fontsource/nunito": ^5.3.1
-    "@octokit/rest": ^22.0.1
-    "@tailwindcss/postcss": ^4.3.5
-    "@types/gravatar": ^1.8.6
-    "@types/lodash.capitalize": ^4.2.9
-    "@vitest/coverage-v8": 5.1.2
-    ajv: ^8.20.0
-    ajv-formats: ^3.0.1
-    audit-ci: ^8.1.0
-    c8: ^12.0.0
-    commitizen: ^6.1.0
-    cross-env: ^10.1.0
-    cssnano: ^10.2.0
-    date-fns: ^4.4.0
-    deepmerge: ^4.3.1
-    eslint: 10.17.0
-    eslint-plugin-you-dont-need-lodash-underscore: 6.14.0
-    esno: ^4.8.0
-    favicons: ^7.3.1
-    gravatar: ^1.8.2
-    handlebars: ^4.7.10
-    husky: ^9.1.7
-    is-ci: ^4.1.0
-    lint-staged: ^17.7.1
-    lodash.capitalize: ^4.2.1
-    postcss: ^8.5.35
-    prettier: ^3.10.3
-    puppeteer: ^26.3.0
-    semantic-release: ^26.0.3
-    sort-package-json: ^4.2.0
-    tailwindcss: ^4.3.5
-    textlint: ^16.1.4
-    typescript: ^6.0.3
-    vite: 8.4.4
-    vite-plugin-handlebars: ^2.0.3
-    vite-plugin-static-copy: ^4.1.1
-    vitest: ^5.1.2
+"catalogMode": "prefer"
 
-catalogMode: prefer
+"cleanupUnusedCatalogs": true
 
-cleanupUnusedCatalogs: true
+"dedupeInjectedDeps": true
 
-dedupeInjectedDeps: true
+"disallowWorkspaceCycles": true
 
-disallowWorkspaceCycles: true
+"ignoreWorkspaceCycles": false
 
-ignoreWorkspaceCycles: false
+"includeWorkspaceRoot": false
 
-includeWorkspaceRoot: false
+"injectWorkspacePackages": false
 
-injectWorkspacePackages: false
+"linkWorkspacePackages": true
 
-linkWorkspacePackages: true
+"minimumReleaseAge": 1440
 
-minimumReleaseAge: 1440
-
-minimumReleaseAgeExclude:
-    - vitest
+"minimumReleaseAgeExclude":
+    - "vitest"
     - "@vitest/*"
-    - typescript
+    - "typescript"
     - "@types/*"
     - "@anolilab/*"
     - "@commitlint/*"
-    - shell-quote@1.8.4
+    - "shell-quote@1.8.4"
 
-onlyBuiltDependencies:
-    - puppeteer
-    - sharp
-    - unrs-resolver
-
-overrides:
-    chrono-node@<2.2.4: ">=2.10.3 <3"
-    # 4.20.4 supports minimatch 11; older releases import the removed `makeRe`.
-    eslint-plugin-import-x@<4.20.4: ">=4.20.4 <5"
-    glob@10: ">=14.0.6 <15"
-    glob@13: ">=14.0.6 <15"
-    katex@<0.18.2: ">=0.18.2"
-    minimatch@9: ">=11.0.8 <12"
-    minimatch@10: ">=11.0.8 <12"
-    semver: 7.8.6
-
-audit:
-    ignore:
+"audit":
+    "ignore":
         # GHSA-vfj7-8cjw-p6xm (braces stack exhaustion on deeply nested patterns) — no patched
         # release: the advisory covers <=3.0.3 and 3.0.3 is the latest on npm. Reached only through
         # micromatch@4 and chokidar@3 in devDependencies; the patterns are ours, not attacker input.
-        - GHSA-vfj7-8cjw-p6xm
+        - "GHSA-vfj7-8cjw-p6xm"
 
-preferWorkspacePackages: true
+"preferWorkspacePackages": true
 
-saveWorkspaceProtocol: true
+"saveWorkspaceProtocol": true
 
-sharedWorkspaceLockfile: true
+"sharedWorkspaceLockfile": true
 
-shellEmulator: true
+"shellEmulator": true
 
-trustPolicy: no-downgrade
+"trustPolicy": "no-downgrade"
 
-trustPolicyExclude:
-    - cached-factory@0.1.0
-    - undici-types@6.21.0
-    - undici@5.29.0
-    - chromium-bidi@157.0.8090-0
+"trustPolicyExclude":
+    - "cached-factory@0.1.0"
+    - "undici-types@6.21.0"
+    - "undici@5.29.0"
+    - "chromium-bidi@157.0.8090-0"
+
+"overrides":
+    "chrono-node@<2.2.4": ">=2.10.3 <3"
+    # 4.20.4 supports minimatch 11; older releases import the removed `makeRe`.
+    "eslint-plugin-import-x@<4.20.4": ">=4.20.4 <5"
+    "glob@10": ">=14.0.6 <15"
+    "glob@13": ">=14.0.6 <15"
+    "katex@<0.18.2": ">=0.18.2"
+    "minimatch@10": ">=11.0.8 <12"
+    "minimatch@9": ">=11.0.8 <12"
+    "semver": "7.8.6"
+
+"catalog":
+    "@anolilab/commitlint-config": "^11.0.0"
+    "@anolilab/eslint-config": "^31.0.3"
+    "@anolilab/lint-staged-config": "^14.0.0"
+    "@anolilab/prettier-config": "^11.0.0"
+    "@anolilab/resume-schema": "2.0.3"
+    "@anolilab/semantic-release-preset": "^13.4.43"
+    "@anolilab/textlint-config": "^14.0.0"
+    "@anolilab/unplugin-favicons": "^6.0.0"
+    "@commitlint/cli": "^21.3.0"
+    "@commitlint/config-conventional": "^21.3.0"
+    "@eslint/css": "^2.0.1"
+    "@fontsource/noto-sans-sc": "^5.3.2"
+    "@fontsource/nunito": "^5.3.1"
+    "@octokit/rest": "^22.0.1"
+    "@tailwindcss/postcss": "^4.3.5"
+    "@types/gravatar": "^1.8.6"
+    "@vitest/coverage-v8": "5.1.2"
+    "ajv": "^8.20.0"
+    "ajv-formats": "^3.0.1"
+    "audit-ci": "^8.1.0"
+    "c8": "^12.0.0"
+    "commitizen": "^6.1.0"
+    "cross-env": "^10.1.0"
+    "cssnano": "^10.2.0"
+    "date-fns": "^4.4.0"
+    "deepmerge": "^4.3.1"
+    "eslint": "10.17.0"
+    "eslint-plugin-you-dont-need-lodash-underscore": "6.14.0"
+    "esno": "^4.8.0"
+    "favicons": "^7.3.1"
+    "gravatar": "^1.8.2"
+    "handlebars": "^4.7.10"
+    "husky": "^9.1.7"
+    "is-ci": "^4.1.0"
+    "lint-staged": "^17.7.1"
+    "postcss": "^8.5.35"
+    "prettier": "^3.10.3"
+    "puppeteer": "^26.3.0"
+    "semantic-release": "^26.0.3"
+    "sort-package-json": "^4.2.0"
+    "tailwindcss": "^4.3.5"
+    "textlint": "^16.1.4"
+    "typescript": "^6.0.3"
+    "vite": "8.4.4"
+    "vite-plugin-handlebars": "^2.0.3"
+    "vite-plugin-static-copy": "^4.1.1"
+    "vitest": "^5.1.2"
+
+"onlyBuiltDependencies":
+    - "puppeteer"
+    - "sharp"
+    - "unrs-resolver"

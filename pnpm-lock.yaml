@@ -255,9 +255,6 @@ catalogs:
         "@types/gravatar":
             specifier: ^1.8.6
             version: 1.8.6
-        "@types/lodash.capitalize":
-            specifier: ^4.2.9
-            version: 4.2.9
         "@vitest/coverage-v8":
             specifier: 5.1.2
             version: 5.1.2
@@ -315,9 +312,6 @@ catalogs:
         lint-staged:
             specifier: ^17.7.1
             version: 17.7.1
-        lodash.capitalize:
-            specifier: ^4.2.1
-            version: 4.2.1
         postcss:
             specifier: ^8.5.35
             version: 8.5.35
@@ -398,9 +392,6 @@ importers:
             gravatar:
                 specifier: "catalog:"
                 version: 1.8.2
-            lodash.capitalize:
-                specifier: "catalog:"
-                version: 4.2.1
             puppeteer:
                 specifier: "catalog:"
                 version: 26.3.0
@@ -441,9 +432,6 @@ importers:
             "@types/gravatar":
                 specifier: "catalog:"
                 version: 1.8.6
-            "@types/lodash.capitalize":
-                specifier: "catalog:"
-                version: 4.2.9
             "@vitest/coverage-v8":
                 specifier: "catalog:"
                 version: 5.1.2(vitest@5.1.2)
@@ -2129,12 +2117,6 @@ packages:
 
     "@types/katex@0.16.8":
         resolution: { integrity: sha512-trgaNyfU+Xh2Tc+ABIb44a5AYUpicB3uwirOioeOkNPPbmgRNtcWyDeeFRzjPZENO9Vq8gvVqfhaaXWLlevVwg== }
-
-    "@types/lodash.capitalize@4.2.9":
-        resolution: { integrity: sha512-SV1dav/WbuI816SVig4trFz8ID/m5maVzC8I/E/DejPvmlXvIhw7Y0GWxJ03UhU6qaZOj6qQnR1xxC0mP7ZXoQ== }
-
-    "@types/lodash@4.17.28":
-        resolution: { integrity: sha512-2iP9dTMtHQOGZq086o7CyIVz5h3hCS7xqG1dZg3hfbxqcB5/ZaFD+vOp9ebR8YlbCQr84OQjBiv/qgITjHSrYA== }
 
     "@types/mdast@3.0.15":
         resolution: { integrity: sha512-LnwD+mUEfxWMa1QpDraczIn6k0Ee3SMicuYSSzS6ZYl2gKS09EClnJYGd8Du6rfc5r/GZEk5o1mRb8TaTj03sQ== }
@@ -9208,12 +9190,6 @@ snapshots:
     "@types/json-schema@7.0.15": {}
 
     "@types/katex@0.16.8": {}
-
-    "@types/lodash.capitalize@4.2.9":
-        dependencies:
-            "@types/lodash": 4.17.28
-
-    "@types/lodash@4.17.28": {}
 
     "@types/mdast@3.0.15":
         dependencies:

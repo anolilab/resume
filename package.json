@@ -27,12 +27,14 @@
     "scripts": {
         "audit": "audit-ci --config ./audit-ci.jsonc",
         "build": "tsc && cross-env NODE_ENV='production' vite build",
-        "build:pdf": "esno ./bin/build-pdf.ts",
+        "build:affected:packages": "pnpm run build",
+        "build:pdf": "esno ./bin/build-pdf.mts",
         "clean": "rimraf node_modules dist",
         "commit": "cz",
         "dev": "vite",
-        "download:resume": "esno ./bin/download-resume-gist.ts",
+        "download:resume": "esno ./bin/download-resume-gist.mts",
         "lint": "pnpm run lint:text && pnpm run lint:prettier && pnpm run lint:eslint",
+        "lint:affected:eslint": "pnpm run lint:eslint",
         "lint:commits": "pnpm commitlint --from HEAD~1 --to HEAD --verbose",
         "lint:eslint": "eslint .",
         "lint:eslint:fix": "eslint . --fix",
@@ -59,7 +61,6 @@
         "deepmerge": "catalog:",
         "esno": "catalog:",
         "gravatar": "catalog:",
-        "lodash.capitalize": "catalog:",
         "puppeteer": "catalog:"
     },
     "devDependencies": {
@@ -75,7 +76,6 @@
         "@eslint/css": "catalog:",
         "@tailwindcss/postcss": "catalog:",
         "@types/gravatar": "catalog:",
-        "@types/lodash.capitalize": "catalog:",
         "@vitest/coverage-v8": "catalog:",
         "audit-ci": "catalog:",
         "c8": "catalog:",
