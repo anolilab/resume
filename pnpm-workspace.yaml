@@ -26,7 +26,7 @@ catalog:
     "@vitest/coverage-v8": 5.1.2
     ajv: ^8.20.0
     ajv-formats: ^3.0.1
-    audit-ci: ^7.1.1
+    audit-ci: ^8.0.1
     c8: ^12.0.0
     commitizen: ^4.3.2
     cross-env: ^10.1.0
