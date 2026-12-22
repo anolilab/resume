@@ -43,7 +43,7 @@ catalog:
     lodash.capitalize: ^4.2.1
     postcss: ^8.5.34
     prettier: ^3.10.3
-    puppeteer: ^25.19.0
+    puppeteer: ^26.3.0
     semantic-release: ^26.0.3
     sort-package-json: ^4.2.0
     tailwindcss: ^4.3.5
