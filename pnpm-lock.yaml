@@ -295,7 +295,7 @@ catalogs:
       specifier: ^25.19.0
       version: 25.19.0
     semantic-release:
-      specifier: ^26.0.2
+      specifier: ^26.0.3
       version: 26.0.3
     sort-package-json:
       specifier: ^4.2.0
