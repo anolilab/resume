@@ -6,7 +6,10 @@
         "target": "ESNext",
         "module": "ESNext",
 
-        "moduleResolution": "node",
+        "moduleResolution": "bundler",
+        "paths": {
+            "@anolilab/resume-schema": ["./node_modules/@anolilab/resume-schema/types.d.ts"]
+        },
         "resolveJsonModule": true,
         "allowJs": true,
         "strict": true,
@@ -29,6 +32,6 @@
         "isolatedModules": true,
         "skipLibCheck": true
     },
-    "include": ["src/**/*.ts", "src/main.tsx", "vitest.config.ts", "types.d.ts", "vite.config.ts", "bin/**/*.ts", "__tests__/**/*.ts"],
+    "include": ["src/**/*.ts", "src/main.tsx", "vitest.config.ts", "types.d.ts", "vite.config.ts", "bin/**/*.mts", "tests/**/*.ts"],
     "exclude": ["dist", "node_modules"]
 }

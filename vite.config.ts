@@ -5,8 +5,7 @@ import deepmerge from "deepmerge";
 import Handlebars from "handlebars";
 import type { UserConfig } from "vite";
 import { defineConfig, loadEnv } from "vite";
-import { ViteFaviconsPlugin } from "vite-plugin-favicon2";
-// @ts-expect-error - no types available
+import unpluginFavicons from "@anolilab/unplugin-favicons/vite";
 import handlebars from "vite-plugin-handlebars";
 import { viteStaticCopy } from "vite-plugin-static-copy";
 
@@ -111,7 +110,7 @@ export default defineConfig(async (config: UserConfig): Promise<Omit<UserConfig,
                     },
                 },
             }),
-            ViteFaviconsPlugin({
+            unpluginFavicons({
                 inject: true,
                 logo: "assets/favicon.svg",
             }),

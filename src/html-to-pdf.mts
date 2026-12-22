@@ -41,7 +41,7 @@ export default async function htmlToPdf(htmlPath: string, assets: string[], expo
             .readFileSync(htmlPath)
             .toString()
             .replaceAll(/<link.*>/g, "")
-            .replace("</title>", `</title>${transformedAssets.join("")}`),
+            .replace("</title>", () => `</title>${transformedAssets.join("")}`),
         { waitUntil: ["domcontentloaded"] },
     );
     // eslint-disable-next-line no-console

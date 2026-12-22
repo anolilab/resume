@@ -27,12 +27,14 @@
     "scripts": {
         "audit": "audit-ci --config ./audit-ci.jsonc",
         "build": "tsc && cross-env NODE_ENV='production' vite build",
-        "build:pdf": "esno ./bin/build-pdf.ts",
+        "build:affected:packages": "pnpm run build",
+        "build:pdf": "esno ./bin/build-pdf.mts",
         "clean": "rimraf node_modules dist",
         "commit": "cz",
         "dev": "vite",
-        "download:resume": "esno ./bin/download-resume-gist.ts",
+        "download:resume": "esno ./bin/download-resume-gist.mts",
         "lint": "pnpm run lint:text && pnpm run lint:prettier && pnpm run lint:eslint",
+        "lint:affected:eslint": "pnpm run lint:eslint",
         "lint:commits": "pnpm commitlint --from HEAD~1 --to HEAD --verbose",
         "lint:eslint": "eslint .",
         "lint:eslint:fix": "eslint . --fix",
@@ -59,7 +61,6 @@
         "deepmerge": "catalog:",
         "esno": "catalog:",
         "gravatar": "catalog:",
-        "lodash.capitalize": "catalog:",
         "puppeteer": "catalog:"
     },
     "devDependencies": {
@@ -69,12 +70,12 @@
         "@anolilab/prettier-config": "catalog:",
         "@anolilab/semantic-release-preset": "catalog:",
         "@anolilab/textlint-config": "catalog:",
+        "@anolilab/unplugin-favicons": "catalog:",
         "@commitlint/cli": "catalog:",
         "@commitlint/config-conventional": "catalog:",
         "@eslint/css": "catalog:",
         "@tailwindcss/postcss": "catalog:",
         "@types/gravatar": "catalog:",
-        "@types/lodash.capitalize": "catalog:",
         "@vitest/coverage-v8": "catalog:",
         "audit-ci": "catalog:",
         "c8": "catalog:",
@@ -82,6 +83,8 @@
         "cross-env": "catalog:",
         "cssnano": "catalog:",
         "eslint": "catalog:",
+        "eslint-plugin-you-dont-need-lodash-underscore": "catalog:",
+        "favicons": "catalog:",
         "handlebars": "catalog:",
         "husky": "catalog:",
         "is-ci": "catalog:",
@@ -94,13 +97,12 @@
         "textlint": "catalog:",
         "typescript": "catalog:",
         "vite": "catalog:",
-        "vite-plugin-favicon2": "catalog:",
         "vite-plugin-handlebars": "catalog:",
         "vite-plugin-static-copy": "catalog:",
         "vitest": "catalog:"
     },
     "packageManager": "pnpm@12.30.1",
     "engines": {
-        "node": ">=22"
+        "node": ">=22.24.0"
     }
 }
