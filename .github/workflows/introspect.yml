@@ -21,7 +21,7 @@ jobs:
         runs-on: "ubuntu-latest"
         steps:
             - name: "Harden Runner"
-              uses: "step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab" # v2.24.0
+              uses: "step-security/harden-runner@2729a7c62761011636927c1fdd6ae297c79cf96c" # v2.24.1
               with:
                   egress-policy: "audit"
 
@@ -35,7 +35,7 @@ jobs:
                   EMAIL: "github-actions[bot]@users.noreply.github.com"
 
             - name: "Check workflow files"
-              uses: "jdx/arbitre@89e2bcc95c89e7d4509061a19636c436f808a726" # v3.0.0
+              uses: "jdx/arbitre@e96132ce6c8d7f0053b56b652f86d8b5ae3e8ef5" # v3.1.0
               with:
                   profile: "correctness"
                   args: "--shellcheck="
