@@ -223,8 +223,8 @@ catalogs:
       specifier: 2.0.3
       version: 2.0.3
     '@anolilab/semantic-release-preset':
-      specifier: ^13.4.43
-      version: 13.4.43
+      specifier: ^13.4.44
+      version: 13.4.45
     '@anolilab/textlint-config':
       specifier: ^14.0.0
       version: 14.0.0
@@ -411,7 +411,7 @@ importers:
         version: 11.0.0(prettier@3.10.3)
       '@anolilab/semantic-release-preset':
         specifier: 'catalog:'
-        version: 13.4.43(@visulima/yaml@2.0.0)(json5@2.2.3)(jsonc-parser@3.3.1)(semantic-release@26.0.3(supports-color@9.4.0))(supports-color@9.4.0)
+        version: 13.4.45(@visulima/yaml@2.0.0)(json5@2.2.3)(jsonc-parser@3.3.1)(semantic-release@26.0.3(supports-color@9.4.0))(supports-color@9.4.0)
       '@anolilab/textlint-config':
         specifier: 'catalog:'
         version: 14.0.0(supports-color@9.4.0)(textlint@16.2.1(supports-color@9.4.0))
@@ -665,16 +665,16 @@ packages:
     resolution: {integrity: sha512-NU1XEX8sOgM0G7Otfhat0MPxQjvRVs/eloPThG6F91VeqyF4XXtIlZZyMTDt4ujvOO+GpXGnEwU7xZyMRbOiYA==}
     engines: {node: '>=16'}
 
-  '@anolilab/semantic-release-clean-package-json@5.5.31':
-    resolution: {integrity: sha512-3IEPh+9rslyFBaVOIWcyNPbWZ7nM1URUns9xXXssXFPlT+ua+RpC4qFXgF37N3xXQJNiubS4+PCjY6uLOFduzg==}
+  '@anolilab/semantic-release-clean-package-json@5.5.32':
+    resolution: {integrity: sha512-33OZncWBUaZpJx03Rnht+/sVVNH8cUaDODlvSYAe/SvFYj6oJBk8Y+ehtKHhdC7FkNNXiuoCTQm9ksBvQ297bw==}
     engines: {node: ^22.14.0 || >=24.10.0}
 
-  '@anolilab/semantic-release-preset@13.4.43':
-    resolution: {integrity: sha512-KD3nhuJ1aH90F/6vYl0EGLrEhEgo12tlRAcUkDym23WB+2LDncIEXB5nz/IRzXL0BvCLIYvZxlCh4NMNBH2U0g==}
+  '@anolilab/semantic-release-preset@13.4.45':
+    resolution: {integrity: sha512-E1naM5/I/+8Y9GKi5BtrQiTprh65cz20IX70T0z7+immRfOEysGMOskkXk+7K4+n5nJLQoVfX6Fef6kxMLI9kw==}
     engines: {node: ^22.14.0 || >=24.10.0}
     os: [darwin, linux, win32]
     peerDependencies:
-      '@anolilab/semantic-release-pnpm': 8.1.39
+      '@anolilab/semantic-release-pnpm': 8.1.41
       '@semantic-release/npm': 13.2.0
       semantic-release: ^25.0.9 || ^26.0.0
       semantic-release-yarn: ^3.0.2
@@ -2466,11 +2466,6 @@ packages:
     engines: {node: '>=20.19 <=25.x'}
     os: [darwin, linux, win32]
 
-  '@visulima/path@3.1.0':
-    resolution: {integrity: sha512-vCncF9YVP4zf+GKPRx7PTyxtivlUqJP22jWFcFpLhrM8raGX+WckNQWV/uxeOpfkEWN363zBi9TWcc5XQLcagw==}
-    engines: {node: ^22.14.0 || >=24.10.0}
-    os: [darwin, linux, win32]
-
   '@visulima/path@5.0.0':
     resolution: {integrity: sha512-4OBtMLJYmAWPHMxqpC2yijvdq1DLyX8aiG5H/qQLBHaeh7H2vCDGamXGA3hi9zvcA7NULAXpgLjQIHHgt5p1eQ==}
     engines: {node: ^22.14.0 || >=24.10.0}
@@ -3294,6 +3289,10 @@ packages:
   detect-indent@7.0.2:
     resolution: {integrity: sha512-y+8xyqdGLL+6sh0tVeHcfP/QDd8gUgbasolJJpY7NgeQGSZ739bDtSiaiDgtoicy+mtYB81dKLxO9xRhCyIB3A==}
     engines: {node: '>=12.20'}
+
+  detect-indent@8.0.0:
+    resolution: {integrity: sha512-HlWK0LJsJgrcP7DRpdg4mSOIIOdmPKMBOWlY0fzdcOsGs7DyMgxSwQyshf3ULxaX9te++IFCIVxQKSTL88zQOg==}
+    engines: {node: '>=22'}
 
   detect-libc@2.1.2:
     resolution: {integrity: sha512-Btj2BOOO83o3WyH59e8MgXsxEQVcarkUOpEYrubB0urwnN10yQ364rsiByU11nZlqWYZm05i/of7io4mzihBtQ==}
@@ -6860,6 +6859,10 @@ packages:
     resolution: {integrity: sha512-NoSdpq/WEiAg5sjmBkmV/hfxv6HJH4NqPNrqjtSO5CwRmpsDfaf4begxW34KdJykH/l1yHtwBWQkCRdoXO8mPA==}
     engines: {node: '>=20'}
 
+  type-fest@6.0.3:
+    resolution: {integrity: sha512-MOJXegkac3h+sWdVb6VY/ACclsa71z3BprNpedGV8ljIzYCo+LRWgyIkWhidKNoiNJOb6kUds1pNCyzQ2p6hJQ==}
+    engines: {node: '>=22'}
+
   typed-array-buffer@1.0.3:
     resolution: {integrity: sha512-nAYYwfY3qnzX30IkA6AQZjVbtK6duGontcQm1WSG1MD94YLqK0515GNApXkoxKOWMusVssAHWLh9SeaoefYFGw==}
     engines: {node: '>= 0.4'}
@@ -7614,13 +7617,13 @@ snapshots:
 
   '@anolilab/resume-schema@2.0.3': {}
 
-  '@anolilab/semantic-release-clean-package-json@5.5.31(@visulima/yaml@2.0.0)(json5@2.2.3)(jsonc-parser@3.3.1)':
+  '@anolilab/semantic-release-clean-package-json@5.5.32(@visulima/yaml@2.0.0)(json5@2.2.3)(jsonc-parser@3.3.1)':
     dependencies:
       '@semantic-release/error': 4.0.0
       '@visulima/fs': 7.0.3(@visulima/yaml@2.0.0)(json5@2.2.3)(jsonc-parser@3.3.1)
-      '@visulima/path': 3.1.0
-      detect-indent: 7.0.2
-      type-fest: 5.10.0
+      '@visulima/path': 5.0.1
+      detect-indent: 8.0.0
+      type-fest: 6.0.3
     transitivePeerDependencies:
       - '@visulima/yaml'
       - ini
@@ -7628,9 +7631,9 @@ snapshots:
       - jsonc-parser
       - smol-toml
 
-  '@anolilab/semantic-release-preset@13.4.43(@visulima/yaml@2.0.0)(json5@2.2.3)(jsonc-parser@3.3.1)(semantic-release@26.0.3(supports-color@9.4.0))(supports-color@9.4.0)':
+  '@anolilab/semantic-release-preset@13.4.45(@visulima/yaml@2.0.0)(json5@2.2.3)(jsonc-parser@3.3.1)(semantic-release@26.0.3(supports-color@9.4.0))(supports-color@9.4.0)':
     dependencies:
-      '@anolilab/semantic-release-clean-package-json': 5.5.31(@visulima/yaml@2.0.0)(json5@2.2.3)(jsonc-parser@3.3.1)
+      '@anolilab/semantic-release-clean-package-json': 5.5.32(@visulima/yaml@2.0.0)(json5@2.2.3)(jsonc-parser@3.3.1)
       '@semantic-release/changelog': 7.0.0(semantic-release@26.0.3(supports-color@9.4.0))
       '@semantic-release/commit-analyzer': 13.0.1(semantic-release@26.0.3(supports-color@9.4.0))(supports-color@9.4.0)
       '@semantic-release/exec': 7.1.0(semantic-release@26.0.3(supports-color@9.4.0))(supports-color@9.4.0)
@@ -9493,8 +9496,6 @@ snapshots:
 
   '@visulima/path@2.0.5': {}
 
-  '@visulima/path@3.1.0': {}
-
   '@visulima/path@5.0.0': {}
 
   '@visulima/path@5.0.1': {}
@@ -10344,6 +10345,8 @@ snapshots:
   detect-indent@6.1.0: {}
 
   detect-indent@7.0.2: {}
+
+  detect-indent@8.0.0: {}
 
   detect-libc@2.1.2: {}
 
@@ -14792,6 +14795,10 @@ snapshots:
   type-fest@4.41.0: {}
 
   type-fest@5.10.0:
+    dependencies:
+      tagged-tag: 1.0.0
+
+  type-fest@6.0.3:
     dependencies:
       tagged-tag: 1.0.0
 
