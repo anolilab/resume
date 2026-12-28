@@ -307,7 +307,7 @@ catalogs:
       specifier: ^4.3.5
       version: 4.3.5
     textlint:
-      specifier: ^16.2.0
+      specifier: ^16.2.1
       version: 16.2.2
     typescript:
       specifier: ^7.1.2
