@@ -109,7 +109,7 @@
     "semantic-release": "^26.0.3"
     "sort-package-json": "^4.2.1"
     "tailwindcss": "^4.3.5"
-    "textlint": "^16.2.1"
+    "textlint": "^16.2.2"
     "typescript": "^7.1.2"
     "vite": "8.4.5"
     "vite-plugin-handlebars": "^2.0.3"
