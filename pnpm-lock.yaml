@@ -235,19 +235,19 @@ catalogs:
       specifier: 5.1.2
       version: 5.1.2
     ajv:
-      specifier: ^8.20.0
+      specifier: ^8.21.0
       version: 8.21.0
     ajv-formats:
       specifier: ^3.0.1
       version: 3.0.1
     audit-ci:
-      specifier: ^8.1.0
+      specifier: ^8.1.1
       version: 8.1.1
     c8:
       specifier: ^12.0.0
       version: 12.0.0
     commitizen:
-      specifier: ^6.1.0
+      specifier: ^6.1.1
       version: 6.1.1
     cross-env:
       specifier: ^10.1.0
@@ -330,7 +330,7 @@ overrides:
   eslint-plugin-import-x@<4.20.4: '>=4.20.4 <5'
   glob@10: '>=14.0.6 <15'
   glob@13: '>=14.0.6 <15'
-  katex@<0.18.2: '>=0.19.1'
+  katex@<0.18.2: '>=0.19.4'
   minimatch@10: '>=11.0.8 <12'
   minimatch@9: '>=11.0.8 <12'
   semver: 7.8.6
@@ -4879,8 +4879,8 @@ packages:
     resolution: {integrity: sha512-eQQBjBnsVtGacsG9uJNB8qOr3yA8rga4wAaGG1qRcBzSIvfhERLrWxMAM1hp5fcS6Abo8M4+bUBTekYR0qTPQw==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
-  katex@0.19.3:
-    resolution: {integrity: sha512-4iKRB0YN9h4gtFxOWZWS/Xhsn3+H7ltGNOcba6xU+TJVpqPmW3F8ExZtfJHiAZsbXUonadt9JNXRxxf6cvExzA==}
+  katex@0.19.4:
+    resolution: {integrity: sha512-A6BFAST8DIJsneMOcyX59AYfUi7CMul1Mr37YVBLGtXNaSvhY0LBLZPffzlrLtWz2eAtV2DYrR6RkK1rvq2aXw==}
     hasBin: true
 
   kebab-case@1.0.2:
@@ -12222,7 +12222,7 @@ snapshots:
 
   jsx-ast-utils-x@0.1.0: {}
 
-  katex@0.19.3:
+  katex@0.19.4:
     dependencies:
       commander: 15.1.0
 
@@ -13056,7 +13056,7 @@ snapshots:
     dependencies:
       '@types/katex': 0.16.8
       devlop: 1.1.0
-      katex: 0.19.3
+      katex: 0.19.4
       micromark-factory-space: 2.1.0
       micromark-util-character: 2.1.1
       micromark-util-symbol: 2.0.1
