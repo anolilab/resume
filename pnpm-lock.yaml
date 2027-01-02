@@ -190,19 +190,19 @@ catalogs:
       specifier: ^31.0.3
       version: 31.0.3
     '@anolilab/lint-staged-config':
-      specifier: ^14.0.0
+      specifier: ^14.0.1
       version: 14.0.1
     '@anolilab/prettier-config':
-      specifier: ^11.0.0
+      specifier: ^11.0.1
       version: 11.0.1
     '@anolilab/resume-schema':
       specifier: 2.0.3
       version: 2.0.3
     '@anolilab/semantic-release-preset':
-      specifier: ^13.4.44
+      specifier: ^13.4.45
       version: 13.4.45
     '@anolilab/textlint-config':
-      specifier: ^14.0.0
+      specifier: ^14.0.1
       version: 14.0.1
     '@anolilab/unplugin-favicons':
       specifier: ^6.0.0
